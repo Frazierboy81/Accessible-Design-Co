@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(212, 208, 206);
+}
+.grid-container {
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   grid-template-rows: 100px 100px;
+   gap: 10px;
+   background-color: rgb(132, 132, 145);
+}
+
+ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.welcome {
+    font-size: xx-large;
+    display: flex;
+    justify-content: center;
+}
+
+
+.greeting {
+    display: flex;
+    justify-content: center;
+}
+
+.item {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(86, 139, 113);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-right: 1200px; 
+}
+
+button {
+   display: flex;
+}
